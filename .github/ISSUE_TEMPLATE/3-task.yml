@@ -3,6 +3,12 @@ description: A specific piece of technical work
 type: Task
 projects: ["nueveit/9"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        ⏱ **Log your time** in a comment on this issue, one entry per line, at the start of the line:
+        `Logged: 2h` · `Logged: 1h 30m` · `Logged: 45m` · `Logged: 1d` (= 8h)
+        Made a mistake? Edit or delete your comment. Totals update every night at 12 AM IST. Only maintainers change the estimate.
   - type: textarea
     id: what
     attributes:
